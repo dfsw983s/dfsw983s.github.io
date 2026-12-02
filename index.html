@@ -1,0 +1,1603 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜星辰电影网_午夜场电影片单_悬疑犯罪冷门佳片</title>
+<meta name="description" content="午夜星辰电影网聚焦午夜场与深夜观影场景，提供悬疑犯罪片单、冷门佳片档案、导演专题、评分榜单与观影指南，适合喜欢深夜独处看片、偏爱类型电影的影迷长期收藏。">
+<meta name="keywords" content="午夜场片单,悬疑犯罪电影,冷门佳片,深夜观影指南,类型片导演专题">
+<style>
+:root{
+  --bg:#0b0e17;
+  --bg-2:#101422;
+  --panel:#151a2b;
+  --panel-2:#1b2136;
+  --line:#262e46;
+  --line-soft:#1f2539;
+  --txt:#e8ecf7;
+  --txt-2:#a7b0c8;
+  --txt-3:#6f7a95;
+  --star:#f2c14e;
+  --star-2:#ffd97a;
+  --accent:#5b7cfa;
+  --accent-2:#8a6cf0;
+  --danger:#e2607a;
+  --ok:#4fc2a0;
+  --r-s:6px;
+  --r-m:10px;
+  --r-l:16px;
+  --sp-1:6px;
+  --sp-2:12px;
+  --sp-3:18px;
+  --sp-4:26px;
+  --sp-5:38px;
+  --sp-6:56px;
+  --shadow:0 8px 28px rgba(0,0,0,.35);
+  --max:1360px;
+  --stick:0px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1100px 520px at 82% -8%, rgba(138,108,240,.18), transparent 60%),
+    radial-gradient(900px 480px at 8% 4%, rgba(91,124,250,.14), transparent 62%),
+    var(--bg);
+  color:var(--txt);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:15px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--star);outline-offset:2px;border-radius:4px}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+
+/* ===== 吸顶公告条 ===== */
+.announce{
+  background:linear-gradient(90deg,#1d2340,#2a2350 55%,#1d2340);
+  border-bottom:1px solid var(--line);
+  font-size:13px;
+  color:var(--txt-2);
+}
+.announce .wrap{
+  display:flex;align-items:center;gap:12px;
+  min-height:38px;padding-top:6px;padding-bottom:6px;
+  overflow:hidden;
+}
+.announce .dot{
+  flex:none;width:7px;height:7px;border-radius:50%;
+  background:var(--star);box-shadow:0 0 0 4px rgba(242,193,78,.16);
+}
+.announce .an-txt{
+  flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.announce .an-txt b{color:var(--star-2);font-weight:600}
+.announce .an-link{
+  flex:none;color:var(--txt);border-bottom:1px dashed var(--txt-3);font-size:12.5px;
+}
+.announce .an-link:hover{color:var(--star-2);border-color:var(--star-2)}
+
+/* ===== 吸顶页头 ===== */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(11,14,23,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  display:flex;align-items:center;gap:22px;
+  min-height:70px;padding-top:10px;padding-bottom:10px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.2}
+.brand-name{font-size:17.5px;font-weight:800;letter-spacing:.5px}
+.brand-sub{font-size:11px;color:var(--txt-3);letter-spacing:2px}
+.nav-main{
+  display:flex;align-items:center;gap:4px;flex:1;min-width:0;flex-wrap:wrap;
+}
+.nav-main a{
+  font-size:14px;color:var(--txt-2);padding:7px 11px;border-radius:var(--r-s);
+  white-space:nowrap;transition:.16s;
+}
+.nav-main a:hover{color:var(--txt);background:var(--panel-2)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:5px 6px 5px 11px;
+}
+.search-box input{
+  width:150px;background:transparent;border:0;color:var(--txt);font-size:13.5px;
+  padding:3px 0;
+}
+.search-box input::placeholder{color:var(--txt-3)}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;font-size:13px;
+  padding:5px 12px;border-radius:var(--r-s);cursor:pointer;transition:.16s;
+}
+.search-box button:hover{background:#4a68e0}
+.btn-ghost{
+  border:1px solid var(--line);border-radius:var(--r-m);background:transparent;
+  color:var(--txt-2);font-size:13.5px;padding:8px 14px;cursor:pointer;transition:.16s;
+}
+.btn-ghost:hover{color:var(--txt);border-color:var(--accent);background:var(--panel-2)}
+
+/* 搜索无结果提示 */
+.search-note{
+  display:none;font-size:13px;color:var(--star-2);
+  padding:10px 0 0;
+}
+.search-note.on{display:block}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(760px 380px at 74% 12%, rgba(242,193,78,.10), transparent 64%),
+    linear-gradient(180deg, rgba(21,26,43,.55), rgba(11,14,23,0));
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(1.2px 1.2px at 18% 22%, rgba(255,255,255,.55), transparent 60%),
+    radial-gradient(1.4px 1.4px at 42% 12%, rgba(255,255,255,.42), transparent 60%),
+    radial-gradient(1px 1px at 66% 28%, rgba(255,255,255,.5), transparent 60%),
+    radial-gradient(1.3px 1.3px at 88% 16%, rgba(255,255,255,.4), transparent 60%),
+    radial-gradient(1px 1px at 30% 46%, rgba(255,255,255,.3), transparent 60%),
+    radial-gradient(1.2px 1.2px at 78% 52%, rgba(255,255,255,.35), transparent 60%);
+  opacity:.75;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:var(--sp-5);
+  align-items:center;padding:var(--sp-6) 0 var(--sp-5);
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:12.5px;letter-spacing:1.6px;color:var(--star);
+  border:1px solid rgba(242,193,78,.32);border-radius:999px;
+  padding:5px 13px;background:rgba(242,193,78,.07);
+  margin-bottom:var(--sp-3);
+}
+.hero-kicker i{width:5px;height:5px;border-radius:50%;background:var(--star);font-style:normal}
+.hero h1{
+  font-size:clamp(30px,4.2vw,50px);
+  letter-spacing:2px;line-height:1.18;
+  background:linear-gradient(96deg,#ffffff 22%,#ffe6ad 62%,#c9b3ff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{
+  margin-top:var(--sp-3);font-size:15.5px;color:var(--txt-2);max-width:56ch;
+}
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:10px;margin-top:var(--sp-4);
+}
+.hero-meta span{
+  font-size:12.5px;color:var(--txt-2);
+  border:1px solid var(--line);border-radius:999px;
+  padding:5px 13px;background:var(--panel);
+}
+.hero-meta span b{color:var(--star-2);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--sp-4)}
+.btn-primary{
+  display:inline-block;background:linear-gradient(120deg,var(--accent),var(--accent-2));
+  color:#fff;font-size:14.5px;font-weight:600;padding:11px 24px;border-radius:var(--r-m);
+  box-shadow:0 6px 22px rgba(91,124,250,.32);transition:.18s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 28px rgba(91,124,250,.42)}
+.btn-line{
+  display:inline-block;border:1px solid var(--line);color:var(--txt-2);
+  font-size:14.5px;padding:11px 22px;border-radius:var(--r-m);transition:.18s;
+}
+.btn-line:hover{color:var(--txt);border-color:var(--star);background:var(--panel)}
+
+.hero-art{position:relative;display:flex;justify-content:center}
+.hero-art svg{width:100%;max-width:420px;height:auto}
+
+/* ===== 三栏门户 ===== */
+.portal{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:var(--sp-4);
+  padding:var(--sp-5) 0 var(--sp-6);
+  align-items:start;
+}
+.rail-left,.rail-right{position:sticky;top:calc(70px + 38px + 14px);align-self:start}
+@media (max-width:1024px){
+  .portal{grid-template-columns:minmax(0,1fr) 260px}
+  .rail-left{display:none}
+}
+@media (max-width:740px){
+  .portal{grid-template-columns:minmax(0,1fr)}
+  .rail-right{position:static;order:2}
+}
+
+.panel{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--r-l);
+}
+.panel-pad{padding:var(--sp-3) var(--sp-3)}
+.panel-title{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  font-size:14px;font-weight:700;color:var(--txt);
+  padding:var(--sp-2) var(--sp-3);
+  border-bottom:1px solid var(--line-soft);
+}
+.panel-title .pt-sub{font-size:11.5px;color:var(--txt-3);font-weight:400}
+
+/* 左频道索引 */
+.chan-list li a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:13.5px;color:var(--txt-2);padding:8px 10px;border-radius:var(--r-s);
+  transition:.15s;
+}
+.chan-list li a:hover{background:var(--panel-2);color:var(--txt)}
+.chan-list li a i{
+  font-style:normal;font-size:11px;color:var(--txt-3);
+  background:var(--bg-2);border-radius:4px;padding:1px 6px;
+}
+.rail-note{
+  margin-top:var(--sp-3);font-size:12px;color:var(--txt-3);
+  border-top:1px dashed var(--line);padding-top:var(--sp-2);line-height:1.65;
+}
+
+/* 右栏更新流 */
+.mini-list li{
+  padding:9px 0;border-bottom:1px dashed var(--line-soft);
+}
+.mini-list li:last-child{border-bottom:0}
+.mini-list .mt{font-size:13px;color:var(--txt);display:block;margin-bottom:2px}
+.mini-list .ms{font-size:11.5px;color:var(--txt-3)}
+.rank-list li{
+  display:flex;gap:10px;align-items:flex-start;padding:8px 0;
+  border-bottom:1px dashed var(--line-soft);
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-no{
+  flex:none;width:20px;height:20px;border-radius:5px;
+  display:grid;place-items:center;font-size:11.5px;font-weight:700;
+  background:var(--bg-2);color:var(--txt-3);margin-top:2px;
+}
+.rank-list li:nth-child(1) .rank-no{background:rgba(242,193,78,.16);color:var(--star-2)}
+.rank-list li:nth-child(2) .rank-no{background:rgba(138,108,240,.16);color:#c1b0ff}
+.rank-list li:nth-child(3) .rank-no{background:rgba(79,194,160,.14);color:var(--ok)}
+.rank-list .rt{font-size:13px;color:var(--txt)}
+.rank-list .rs{font-size:11.5px;color:var(--txt-3);display:block}
+
+/* ===== 主内容区板块 ===== */
+.section{margin-bottom:var(--sp-5);scroll-margin-top:calc(70px + 38px + 16px)}
+.sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:14px;
+  margin-bottom:var(--sp-3);flex-wrap:wrap;
+}
+.sec-head h2{
+  font-size:19px;letter-spacing:.6px;display:flex;align-items:center;gap:10px;
+}
+.sec-head h2::before{
+  content:"";width:4px;height:17px;border-radius:2px;
+  background:linear-gradient(180deg,var(--star),var(--accent-2));
+}
+.sec-head .sec-desc{font-size:12.5px;color:var(--txt-3)}
+.sec-more{font-size:12.5px;color:var(--txt-2);border-bottom:1px dashed var(--txt-3)}
+.sec-more:hover{color:var(--star-2);border-color:var(--star-2)}
+
+.lead-text{
+  font-size:14.8px;color:var(--txt-2);line-height:1.9;
+}
+.lead-text p+p{margin-top:var(--sp-2)}
+.lead-text strong{color:var(--txt);font-weight:600}
+
+/* 精选卡片 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:var(--sp-3);
+}
+.movie-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);
+  overflow:hidden;display:flex;flex-direction:column;transition:.18s;
+}
+.movie-card:hover{border-color:rgba(91,124,250,.55);transform:translateY(-2px);box-shadow:var(--shadow)}
+.movie-card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg-2)}
+.movie-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.movie-card:hover .thumb img{transform:scale(1.04)}
+.badge-type{
+  position:absolute;top:9px;left:9px;font-size:11px;
+  background:rgba(11,14,23,.82);color:var(--star-2);
+  border:1px solid rgba(242,193,78,.3);border-radius:5px;padding:2px 8px;
+  backdrop-filter:blur(4px);
+}
+.badge-score{
+  position:absolute;top:9px;right:9px;font-size:12px;font-weight:700;
+  background:rgba(11,14,23,.82);color:var(--star);
+  border-radius:5px;padding:2px 8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h3{font-size:14.5px;letter-spacing:.2px}
+.card-look{
+  font-size:12.5px;color:var(--txt-2);line-height:1.68;flex:1;
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11px;color:var(--txt-2);background:var(--bg-2);
+  border:1px solid var(--line-soft);border-radius:999px;padding:2px 9px;
+}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11.5px;color:var(--txt-3);border-top:1px dashed var(--line-soft);padding-top:8px;
+}
+.card-foot b{color:var(--star-2);font-weight:600}
+
+/* 动态列表 */
+.news-list li{
+  display:flex;gap:14px;align-items:flex-start;
+  padding:13px 0;border-bottom:1px dashed var(--line-soft);
+}
+.news-list li:last-child{border-bottom:0}
+.news-time{
+  flex:none;width:62px;font-size:11.5px;color:var(--txt-3);
+  padding-top:2px;letter-spacing:.3px;
+}
+.news-main{flex:1;min-width:0}
+.news-main .nt{font-size:14px;color:var(--txt);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.news-main .nt em{
+  font-style:normal;font-size:10.5px;color:var(--accent);
+  border:1px solid rgba(91,124,250,.4);border-radius:4px;padding:0 6px;
+}
+.news-main .ns{font-size:12.5px;color:var(--txt-3);margin-top:2px}
+
+/* 分类入口 */
+.cat-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px;
+}
+.cat-item{
+  display:block;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--r-m);padding:12px 13px;transition:.16s;
+}
+.cat-item:hover{border-color:var(--accent);background:var(--panel-2)}
+.cat-item .cn{font-size:13.5px;color:var(--txt);font-weight:600}
+.cat-item .cd{font-size:11.5px;color:var(--txt-3);margin-top:2px}
+.cat-item .cc{font-size:11px;color:var(--star-2);margin-top:6px;display:block}
+
+/* 深度解析 */
+.deep{
+  background:linear-gradient(180deg,var(--panel),#131828);
+  border:1px solid var(--line);border-radius:var(--r-l);
+  padding:var(--sp-4) var(--sp-4);
+}
+.deep h3{
+  font-size:15.5px;margin-top:var(--sp-3);margin-bottom:8px;color:var(--txt);
+  display:flex;align-items:center;gap:8px;
+}
+.deep h3:first-child{margin-top:0}
+.deep h3::before{
+  content:"";width:6px;height:6px;border-radius:50%;background:var(--star);flex:none;
+}
+.deep p{font-size:14.2px;color:var(--txt-2);line-height:1.92;margin-bottom:9px}
+.deep ul{margin:8px 0 12px}
+.deep ul li{
+  font-size:14px;color:var(--txt-2);line-height:1.8;
+  padding-left:16px;position:relative;margin-bottom:5px;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:11px;width:5px;height:5px;
+  border-radius:1px;background:var(--accent);transform:rotate(45deg);
+}
+.deep ul li b{color:var(--txt);font-weight:600}
+
+/* 体验指南：编号步骤 */
+.steps{counter-reset:st;display:grid;gap:11px}
+.step-item{
+  counter-increment:st;
+  display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:13px 15px;
+}
+.step-item::before{
+  content:counter(st,decimal-leading-zero);
+  font-size:13px;font-weight:700;color:var(--star-2);
+  background:rgba(242,193,78,.1);border:1px solid rgba(242,193,78,.24);
+  border-radius:7px;height:30px;display:grid;place-items:center;
+}
+.step-item h3{font-size:14px;margin-bottom:3px}
+.step-item p{font-size:12.8px;color:var(--txt-2);line-height:1.75}
+
+/* 对照面板 */
+.compare{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--sp-3);
+}
+.compare-col{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);
+  padding:var(--sp-3);
+}
+.compare-col h3{
+  font-size:14px;margin-bottom:9px;padding-bottom:8px;
+  border-bottom:1px solid var(--line-soft);color:var(--star-2);
+}
+.compare-col dl{margin:0}
+.compare-col dt{font-size:12.5px;color:var(--txt-3);margin-top:9px}
+.compare-col dt:first-child{margin-top:0}
+.compare-col dd{margin:2px 0 0;font-size:13.2px;color:var(--txt-2);line-height:1.7}
+
+/* FAQ */
+.faq-list{display:grid;gap:9px}
+.faq-list details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  overflow:hidden;
+}
+.faq-list details[open]{border-color:rgba(91,124,250,.5)}
+.faq-list summary{
+  cursor:pointer;list-style:none;padding:13px 44px 13px 15px;position:relative;
+  font-size:14px;color:var(--txt);font-weight:600;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:17px;color:var(--txt-3);font-weight:400;transition:.2s;
+}
+.faq-list details[open] summary::after{content:"–";color:var(--star)}
+.faq-list .faq-body{
+  padding:0 16px 14px;font-size:13.4px;color:var(--txt-2);line-height:1.85;
+  border-top:1px dashed var(--line-soft);padding-top:11px;margin-top:0;
+}
+.faq-list .faq-body b{color:var(--txt);font-weight:600}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:11px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:12px 13px;
+}
+.cmt-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;
+  display:grid;place-items:center;font-size:11.5px;font-weight:700;color:#fff;
+}
+.cmt-name{font-size:12.5px;color:var(--txt);font-weight:600}
+.cmt-star{font-size:11px;color:var(--star);margin-left:auto;letter-spacing:1px}
+.cmt p{font-size:12.8px;color:var(--txt-2);line-height:1.75}
+.cmt .cmt-tag{font-size:11px;color:var(--txt-3);margin-top:6px}
+
+/* 资讯 */
+.news-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--sp-3)}
+.news-card{
+  display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:10px;transition:.16s;
+}
+.news-card:hover{border-color:rgba(91,124,250,.5)}
+.news-card img{width:104px;height:76px;object-fit:cover;border-radius:var(--r-s)}
+.news-card h3{font-size:13.5px;margin-bottom:4px}
+.news-card .nc-date{font-size:11px;color:var(--txt-3);margin-bottom:4px}
+.news-card p{font-size:12px;color:var(--txt-2);line-height:1.65}
+
+/* 相关推荐标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:8px}
+.rel-tags a{
+  font-size:13px;color:var(--txt-2);background:var(--panel);
+  border:1px solid var(--line);border-radius:999px;padding:6px 15px;transition:.16s;
+}
+.rel-tags a:hover{color:var(--txt);border-color:var(--star);background:var(--panel-2)}
+.rel-tags a span{color:var(--txt-3);font-size:11.5px;margin-left:5px}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px}
+.timeline::before{
+  content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;
+  background:linear-gradient(180deg,var(--star),rgba(91,124,250,.35),transparent);
+}
+.timeline li{position:relative;padding-bottom:var(--sp-3)}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-22px;top:6px;width:11px;height:11px;
+  border-radius:50%;background:var(--bg);border:2px solid var(--star);
+}
+.timeline .tl-year{font-size:11.5px;color:var(--star-2);letter-spacing:1px}
+.timeline .tl-t{font-size:14px;color:var(--txt);margin-top:1px}
+.timeline .tl-s{font-size:12.5px;color:var(--txt-3);margin-top:2px;line-height:1.7}
+
+/* 引语卡 */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:var(--sp-3)}
+.quote{
+  background:linear-gradient(150deg,var(--panel-2),var(--panel));
+  border:1px solid var(--line);border-left:3px solid var(--accent-2);
+  border-radius:var(--r-m);padding:var(--sp-3);
+}
+.quote p{font-size:13.4px;color:var(--txt-2);line-height:1.85}
+.quote .q-by{font-size:12px;color:var(--txt-3);margin-top:9px}
+.quote .q-by b{color:var(--txt);font-weight:600}
+
+/* 页尾 */
+.site-foot{
+  border-top:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(21,26,43,.4),rgba(11,14,23,1));
+  padding:var(--sp-5) 0 var(--sp-4);
+  margin-top:var(--sp-4);
+}
+.foot-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:var(--sp-4);
+}
+.foot-brand .brand-name{font-size:16px}
+.foot-brand p{font-size:12.8px;color:var(--txt-3);margin-top:10px;line-height:1.8;max-width:34ch}
+.foot-col h4{font-size:13px;color:var(--txt);margin-bottom:10px}
+.foot-col li{margin-bottom:6px}
+.foot-col a{font-size:12.8px;color:var(--txt-3)}
+.foot-col a:hover{color:var(--star-2)}
+.foot-bottom{
+  margin-top:var(--sp-4);padding-top:var(--sp-3);border-top:1px solid var(--line-soft);
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;
+  font-size:12px;color:var(--txt-3);line-height:1.8;
+}
+.foot-bottom .fb-l{display:flex;flex-wrap:wrap;gap:8px 16px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:var(--sp-4)}
+  .hero-art{order:-1;max-width:320px;margin:0 auto}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:110px}
+}
+@media (max-width:740px){
+  .wrap{padding:0 15px}
+  .head-inner{flex-wrap:wrap;gap:10px;min-height:auto;padding-top:10px}
+  .nav-main{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:2px;padding-bottom:4px}
+  .nav-main a{padding:6px 10px}
+  .head-tools{margin-left:auto}
+  .search-box input{width:96px}
+  .btn-ghost{display:none}
+  .hero{padding-bottom:var(--sp-3)}
+  .hero-grid{padding:var(--sp-4) 0}
+  .sec-head h2{font-size:17px}
+  .deep{padding:var(--sp-3)}
+  .news-card{grid-template-columns:92px minmax(0,1fr)}
+  .news-card img{width:92px;height:70px}
+  .foot-grid{grid-template-columns:1fr}
+  .announce .wrap{min-height:34px}
+  .announce .an-link{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" id="announce">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="an-txt">本周片单更新：<b>午夜场新增 12 部</b>，含《雾港第七夜》4K 修复版、《北方无声》导演剪辑版上线</span>
+    <a class="an-link" href="#latest">查看更新明细 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top" aria-label="午夜星辰电影网首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lgStar" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f2c14e"/>
+            <stop offset="1" stop-color="#8a6cf0"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="#101422" stroke="#2b3450"/>
+        <path d="M20 8.5l2.6 6.1 6.6.6-5 4.3 1.5 6.5L20 22.6l-5.7 3.4 1.5-6.5-5-4.3 6.6-.6z" fill="url(#lgStar)"/>
+        <circle cx="31" cy="11" r="1.4" fill="#ffd97a"/>
+        <circle cx="9" cy="28" r="1.1" fill="#8a6cf0"/>
+        <circle cx="30" cy="30" r="1" fill="#5b7cfa"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">午夜星辰电影网</span>
+        <span class="brand-sub">MIDNIGHT STAR CINEMA</span>
+      </span>
+    </a>
+    <nav class="nav-main" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">午夜片单</a>
+      <a href="#latest">最新更新</a>
+      <a href="#cats">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观影路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">影迷评论</a>
+      <a href="#info">相关资讯</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <input id="q" type="search" placeholder="搜索片名/类型" aria-label="在页面内搜索片名或类型">
+        <button type="button" id="qBtn">查找</button>
+      </div>
+      <button class="btn-ghost" type="button" id="randomPick">随机一部</button>
+    </div>
+  </div>
+  <div class="wrap"><p class="search-note" id="searchNote"></p></div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-kicker"><i aria-hidden="true"></i>午夜场 · 类型片 · 冷门佳片档案</span>
+      <h1>午夜星辰电影网</h1>
+      <p class="hero-lead">
+        一个为深夜观影场景准备的类型片档案站：悬疑犯罪、黑色电影、北欧冷调、亚洲犯罪、科幻惊悚与独立作者电影，
+        按午夜场排片逻辑整理成可检索的片单与档案，每部条目附上时长、分级、修复版本与适合的观看时段。
+      </p>
+      <div class="hero-meta">
+        <span>在架条目 <b>1 286</b></span>
+        <span>本周新增 <b>12 部</b></span>
+        <span>4K 修复 <b>74 部</b></span>
+        <span>导演专题 <b>23 个</b></span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#picks">进入午夜片单</a>
+        <a class="btn-line" href="#guide">先看观影路径</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 420 320" role="presentation">
+        <defs>
+          <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1b2136"/>
+            <stop offset="1" stop-color="#0b0e17"/>
+          </linearGradient>
+          <linearGradient id="moonG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffe6ad"/>
+            <stop offset="1" stop-color="#f2c14e"/>
+          </linearGradient>
+          <radialGradient id="glowG" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#f2c14e" stop-opacity="0.4"/>
+            <stop offset="1" stop-color="#f2c14e" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect x="0" y="0" width="420" height="320" rx="18" fill="url(#skyG)" stroke="#2b3450"/>
+        <circle cx="296" cy="92" r="86" fill="url(#glowG)"/>
+        <circle cx="296" cy="92" r="40" fill="url(#moonG)"/>
+        <circle cx="278" cy="80" r="5" fill="#0b0e17" opacity="0.16"/>
+        <circle cx="308" cy="104" r="3.4" fill="#0b0e17" opacity="0.13"/>
+        <circle cx="304" cy="76" r="2.2" fill="#0b0e17" opacity="0.12"/>
+        <g fill="#ffffff">
+          <circle cx="52" cy="46" r="1.5" opacity="0.75"/>
+          <circle cx="96" cy="82" r="1.1" opacity="0.6"/>
+          <circle cx="140" cy="40" r="1.6" opacity="0.7"/>
+          <circle cx="186" cy="66" r="1" opacity="0.5"/>
+          <circle cx="72" cy="124" r="1.2" opacity="0.55"/>
+          <circle cx="212" cy="30" r="1.3" opacity="0.65"/>
+          <circle cx="248" cy="140" r="1" opacity="0.45"/>
+          <circle cx="36" cy="160" r="1.4" opacity="0.6"/>
+          <circle cx="352" cy="42" r="1.2" opacity="0.6"/>
+          <circle cx="384" cy="96" r="1" opacity="0.5"/>
+          <circle cx="168" cy="112" r="1" opacity="0.4"/>
+        </g>
+        <!-- 城市剪影 -->
+        <g fill="#0d1120" stroke="#2b3450" stroke-width="1">
+          <rect x="20" y="228" width="34" height="62"/>
+          <rect x="60" y="204" width="26" height="86"/>
+          <rect x="92" y="242" width="40" height="48"/>
+          <rect x="138" y="216" width="22" height="74"/>
+          <rect x="166" y="250" width="46" height="40"/>
+          <rect x="218" y="222" width="28" height="68"/>
+          <rect x="252" y="244" width="36" height="46"/>
+          <rect x="294" y="212" width="24" height="78"/>
+          <rect x="324" y="238" width="42" height="52"/>
+          <rect x="372" y="222" width="28" height="68"/>
+        </g>
+        <g fill="#f2c14e" opacity="0.55">
+          <rect x="28" y="240" width="5" height="7"/><rect x="40" y="256" width="5" height="7"/>
+          <rect x="66" y="216" width="5" height="7"/><rect x="74" y="236" width="5" height="7"/>
+          <rect x="102" y="256" width="5" height="7"/><rect x="118" y="268" width="5" height="7"/>
+          <rect x="144" y="230" width="5" height="7"/><rect x="176" y="262" width="5" height="7"/>
+          <rect x="226" y="236" width="5" height="7"/><rect x="236" y="258" width="5" height="7"/>
+          <rect x="300" y="226" width="5" height="7"/><rect x="332" y="252" width="5" height="7"/>
+          <rect x="380" y="236" width="5" height="7"/>
+        </g>
+        <!-- 胶片带 -->
+        <g transform="translate(26 276)">
+          <rect x="0" y="0" width="368" height="26" rx="6" fill="#151a2b" stroke="#2b3450"/>
+          <g fill="#0b0e17">
+            <rect x="10" y="6" width="12" height="14" rx="2"/>
+            <rect x="30" y="6" width="12" height="14" rx="2"/>
+            <rect x="50" y="6" width="12" height="14" rx="2"/>
+            <rect x="326" y="6" width="12" height="14" rx="2"/>
+            <rect x="346" y="6" width="12" height="14" rx="2"/>
+          </g>
+          <rect x="72" y="6" width="246" height="14" rx="2" fill="#8a6cf0" opacity="0.22"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏门户 -->
+<div class="wrap portal">
+
+  <!-- 左频道索引 -->
+  <aside class="rail-left" aria-label="频道索引">
+    <div class="panel">
+      <div class="panel-title">频道索引 <span class="pt-sub">10 个</span></div>
+      <ul class="chan-list panel-pad" style="padding-top:8px;padding-bottom:10px">
+        <li><a href="#cats">悬疑犯罪 <i>386</i></a></li>
+        <li><a href="#cats">黑色电影 <i>142</i></a></li>
+        <li><a href="#cats">北欧冷调 <i>96</i></a></li>
+        <li><a href="#cats">亚洲犯罪 <i>178</i></a></li>
+        <li><a href="#cats">科幻惊悚 <i>124</i></a></li>
+        <li><a href="#cats">独立作者电影 <i>210</i></a></li>
+        <li><a href="#cats">4K 修复档案 <i>74</i></a></li>
+        <li><a href="#cats">导演专题 <i>23</i></a></li>
+        <li><a href="#cats">午夜短片集 <i>68</i></a></li>
+        <li><a href="#cats">纪录片单元 <i>45</i></a></li>
+      </ul>
+      <p class="rail-note" style="margin:0 var(--sp-3) var(--sp-3)">
+        频道按午夜场排片习惯分区，深夜 23:00 后优先推荐 95 分钟以内的条目。
+      </p>
+    </div>
+  </aside>
+
+  <!-- 中主内容 -->
+  <main>
+
+    <!-- 1. 领域概览 -->
+    <section class="section" id="overview">
+      <div class="sec-head">
+        <h2>午夜场类型片概览</h2>
+        <span class="sec-desc">深夜观影的方向与当下值得关注的具体内容</span>
+      </div>
+      <div class="panel panel-pad">
+        <div class="lead-text">
+          <p>
+            午夜场并不是单一类型，而是一套观影时段与内容气质的组合：<strong>低照度、强氛围、节奏偏慢但信息密度高</strong>，
+            适合一个人戴耳机或在小厅里连续看完。按内容方向划分，主流可以归为六类——
+            悬疑犯罪（本格推理与社会派并行）、黑色电影（1940—1970 年代好莱坞及新黑色电影）、
+            北欧冷调（冰岛、丹麦、挪威的犯罪剧与冷面惊悚）、亚洲犯罪（韩国、日本、香港的都市罪案与黑帮片）、
+            科幻惊悚（近未来设定与幽闭空间叙事）、独立作者电影（长镜头、非线性的低成本作品）。
+          </p>
+          <p>
+            当下值得关注的具体内容有三条线：一是<strong>《雾港第七夜》4K 修复版</strong>上线，原版 1998 年的夜景噪点被重新调色，
+            港口长镜头段落观感提升明显；二是<strong>北欧犯罪剧《北方无声》导演剪辑版</strong>补回 26 分钟家庭线，
+            案件动机的层次更完整；三是<strong>导演专题「冷面与冷光」</strong>收录 9 部北欧摄影风格作品，
+            从《雪线以北》到《无声证词》，适合按摄影师脉络连着看。此外，午夜短片集本季新增 11 部 20 分钟以内的作品，
+            更适合工作日夜里的碎片时间。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 精选片单 -->
+    <section class="section" id="picks">
+      <div class="sec-head">
+        <h2>午夜场精选片单</h2>
+        <a class="sec-more" href="#cats">按类型筛选 →</a>
+      </div>
+      <div class="card-grid" id="pickGrid">
+
+        <article class="movie-card" data-key="雾港第七夜 悬疑犯罪 4K修复 港口 黑色">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/wugang-diqiye31/400/300" width="400" height="300" loading="lazy" alt="雾港第七夜港口夜景修复版画面">
+            <span class="badge-type">悬疑犯罪</span>
+            <span class="badge-score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港第七夜</h3>
+            <p class="card-look">1998 年港口罪案片，全程夜戏。修复版重调了码头钠灯的青绿色偏，第七夜对峙长镜头现在能看清雾里三层人物站位。</p>
+            <div class="tag-row"><span class="tag">4K 修复</span><span class="tag">港口夜戏</span><span class="tag">长镜头</span></div>
+            <div class="card-foot"><span>时长 118 分钟</span><b>本周热度 ↑</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="北方无声 北欧冷调 导演剪辑版 犯罪剧 冰岛">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/beifang-wusheng18/400/300" width="400" height="300" loading="lazy" alt="北方无声冰岛雪原犯罪剧剧照">
+            <span class="badge-type">北欧冷调</span>
+            <span class="badge-score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>北方无声（导演剪辑版）</h3>
+            <p class="card-look">补回 26 分钟家庭线后，失踪案与小镇家族史扣在一起。第一集前 12 分钟的雪原空镜值得单独看一遍。</p>
+            <div class="tag-row"><span class="tag">冰岛</span><span class="tag">慢节奏</span><span class="tag">家庭线</span></div>
+            <div class="card-foot"><span>6 集 × 52 分钟</span><b>新上线</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="雪线以北 北欧冷调 摄影 公路 挪威">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/xuexian-yibei07/400/300" width="400" height="300" loading="lazy" alt="雪线以北挪威公路雪景画面">
+            <span class="badge-type">北欧冷调</span>
+            <span class="badge-score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线以北</h3>
+            <p class="card-look">挪威公路罪案，两个警察押送证人穿越封路山区。全片几乎没有配乐，靠引擎声和雪粒敲玻璃推进情绪。</p>
+            <div class="tag-row"><span class="tag">公路片</span><span class="tag">无配乐</span><span class="tag">封闭空间</span></div>
+            <div class="card-foot"><span>时长 96 分钟</span><b>适合 23:00 后</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="无声证词 亚洲犯罪 法庭 韩国 反转">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/wusheng-zhengci22/400/300" width="400" height="300" loading="lazy" alt="无声证词韩国法庭罪案片剧照">
+            <span class="badge-type">亚洲犯罪</span>
+            <span class="badge-score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p class="card-look">以手语翻译为关键证人的法庭片，中段 20 分钟无台词审讯段落是整部片的核心，靠字幕与视线完成反转。</p>
+            <div class="tag-row"><span class="tag">法庭</span><span class="tag">手语</span><span class="tag">无台词段落</span></div>
+            <div class="card-foot"><span>时长 124 分钟</span><b>评分稳定</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="雨夜霓虹 黑色电影 新黑色 香港 霓虹">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yuye-nihong45/400/300" width="400" height="300" loading="lazy" alt="雨夜霓虹新黑色电影街头霓虹画面">
+            <span class="badge-type">黑色电影</span>
+            <span class="badge-score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜霓虹</h3>
+            <p class="card-look">新黑色电影代表作，全程实景雨夜拍摄。霓虹反光在湿地面上的层次，是判断拷贝质量的重要参照。</p>
+            <div class="tag-row"><span class="tag">新黑色</span><span class="tag">实景雨夜</span><span class="tag">香港</span></div>
+            <div class="card-foot"><span>时长 108 分钟</span><b>经典条目</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="第七轨道 科幻惊悚 空间站 幽闭 近未来">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/diqiguidao13/400/300" width="400" height="300" loading="lazy" alt="第七轨道空间站幽闭走廊画面">
+            <span class="badge-type">科幻惊悚</span>
+            <span class="badge-score">8.0</span>
+          </div>
+          <div class="card-body">
+            <h3>第七轨道</h3>
+            <p class="card-look">空间站失联后的 72 小时。全程单场景，靠走廊灯管闪烁频率暗示时间流逝，适合喜欢幽闭叙事的观众。</p>
+            <div class="tag-row"><span class="tag">单场景</span><span class="tag">幽闭</span><span class="tag">时间叙事</span></div>
+            <div class="card-foot"><span>时长 89 分钟</span><b>短片感强</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="长夜放映员 独立作者电影 长镜头 影院 低成本">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/changye-fangyingyuan09/400/300" width="400" height="300" loading="lazy" alt="长夜放映员老影院放映厅画面">
+            <span class="badge-type">独立作者</span>
+            <span class="badge-score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜放映员</h3>
+            <p class="card-look">一家即将关闭的老影院，最后一位放映员连放七夜。全片 14 个固定机位长镜头，讲的其实是看电影这件事本身。</p>
+            <div class="tag-row"><span class="tag">长镜头</span><span class="tag">影院</span><span class="tag">低成本</span></div>
+            <div class="card-foot"><span>时长 102 分钟</span><b>口碑条目</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="零点十七分 午夜短片集 短片 都市 悬疑">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/lingdian-shiqifen27/400/300" width="400" height="300" loading="lazy" alt="零点十七分都市深夜短片集画面">
+            <span class="badge-type">午夜短片</span>
+            <span class="badge-score">7.9</span>
+          </div>
+          <div class="card-body">
+            <h3>零点十七分（短片集）</h3>
+            <p class="card-look">11 部 20 分钟以内的都市深夜短片，每部都发生在同一列末班地铁上，看完可以按车厢顺序重排时间线。</p>
+            <div class="tag-row"><span class="tag">短片集</span><span class="tag">末班地铁</span><span class="tag">碎片时间</span></div>
+            <div class="card-foot"><span>11 部 × 12—20 分钟</span><b>本季新增</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="铁幕回声 黑色电影 冷战 黑白 谍战">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tiemu-huisheng36/400/300" width="400" height="300" loading="lazy" alt="铁幕回声冷战黑白谍战片画面">
+            <span class="badge-type">黑色电影</span>
+            <span class="badge-score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>铁幕回声</h3>
+            <p class="card-look">黑白冷战谍战片，全片 70% 场景在火车站与地下通道。阴影调度是教科书级，适合研究低照度布光。</p>
+            <div class="tag-row"><span class="tag">黑白</span><span class="tag">冷战</span><span class="tag">布光参考</span></div>
+            <div class="card-foot"><span>时长 111 分钟</span><b>经典条目</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="深水区 悬疑犯罪 社会派 潜水 调查">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shenshuiqu24/400/300" width="400" height="300" loading="lazy" alt="深水区潜水调查悬疑片画面">
+            <span class="badge-type">悬疑犯罪</span>
+            <span class="badge-score">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3>深水区</h3>
+            <p class="card-look">社会派罪案，潜水员在库区打捞证据。水下段落占全片三分之一，噪点和浑浊感反而是叙事的一部分。</p>
+            <div class="tag-row"><span class="tag">社会派</span><span class="tag">水下摄影</span><span class="tag">调查线</span></div>
+            <div class="card-foot"><span>时长 132 分钟</span><b>需整段看</b></div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-key="末班渡轮 亚洲犯罪 日本 都市 罪案">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/moban-dulun52/400/300" width="400" height="300" loading="lazy" alt="末班渡轮日本都市罪案片画面">
+            <span class="badge-type">亚洲犯罪</span>
+            <span class="badge-score">7.8</span>
+          </div>
+          <div class="card-body">
+            <h3>末班渡轮</h3>
+            <p class="card-look">日本都市罪案，一夜之间在渡轮上发生的三组人物交叉。结构像拼图，第二遍看会发现前 30 分钟埋了全部线索。</p>
+            <div class="tag-row"><span class="tag">交叉叙事</span><span class="tag">一夜</span><span class="tag">重看价值</span></div>
+            <div class="card-foot"><span>时长 97 分钟</span><b>适合二刷</b></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="search-note" id="pickNote"></p>
+    </section>
+
+    <!-- 3. 最新更新 -->
+    <section class="section" id="latest">
+      <div class="sec-head">
+        <h2>最新更新与上线动态</h2>
+        <span class="sec-desc">按上线时间排序，含修复版与剪辑版</span>
+      </div>
+      <div class="panel panel-pad">
+        <ul class="news-list">
+          <li>
+            <span class="news-time">11-29</span>
+            <div class="news-main">
+              <span class="nt">《雾港第七夜》4K 修复版上线 <em>修复</em></span>
+              <span class="ns">重调港口夜景色温，补回原版删减的 3 分钟码头对话。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-29</span>
+            <div class="news-main">
+              <span class="nt">《北方无声》导演剪辑版第 1—3 集解封 <em>新版本</em></span>
+              <span class="ns">家庭线提前到第一集展开，案件动机的铺垫更早出现。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-28</span>
+            <div class="news-main">
+              <span class="nt">导演专题「冷面与冷光」新增 2 部 <em>专题</em></span>
+              <span class="ns">补入《无声证词》与《雪线以北》，专题现收录 9 部作品。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-28</span>
+            <div class="news-main">
+              <span class="nt">午夜短片集《零点十七分》第 9—11 部上线 <em>短片</em></span>
+              <span class="ns">三部短片共用同一列车厢，可按编号重排成完整时间线。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-27</span>
+            <div class="news-main">
+              <span class="nt">《雨夜霓虹》更换高码率拷贝 <em>画质</em></span>
+              <span class="ns">修正了旧拷贝雨夜场景的色带问题，霓虹反光层次恢复。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-27</span>
+            <div class="news-main">
+              <span class="nt">新增「95 分钟以内午夜场」筛选 <em>功能</em></span>
+              <span class="ns">按片长过滤，适合 23:00 之后开看的观众。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-26</span>
+            <div class="news-main">
+              <span class="nt">《深水区》水下段落增加字幕注释 <em>条目</em></span>
+              <span class="ns">补充了潜水术语与库区地理说明，方便第一次看的观众。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-26</span>
+            <div class="news-main">
+              <span class="nt">黑色电影频道新增 12 部 1940 年代条目 <em>频道</em></span>
+              <span class="ns">含 4 部首次提供中文字幕的 B 级黑色电影。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-25</span>
+            <div class="news-main">
+              <span class="nt">《第七轨道》音轨修复完成 <em>修复</em></span>
+              <span class="ns">走廊灯管电流声恢复为原始混音，低频不再被压掉。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-25</span>
+            <div class="news-main">
+              <span class="nt">影迷投票「最想重看午夜场」榜单更新 <em>社区</em></span>
+              <span class="ns">《长夜放映员》升至第二，《铁幕回声》新进前十。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-24</span>
+            <div class="news-main">
+              <span class="nt">《末班渡轮》上线双时间线对照表 <em>条目</em></span>
+              <span class="ns">把三组人物按真实时间重排，二刷前可以先看一眼。</span>
+            </div>
+          </li>
+          <li>
+            <span class="news-time">11-24</span>
+            <div class="news-main">
+              <span class="nt">纪录片单元新增《夜班影院十年》 <em>纪录片</em></span>
+              <span class="ns">记录三家老影院最后十年的排片手账，含大量实拍放映室。</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="section" id="cats">
+      <div class="sec-head">
+        <h2>分类入口</h2>
+        <span class="sec-desc">按类型与档案维度快速定位</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#picks"><span class="cn">悬疑犯罪</span><span class="cd">本格推理 · 社会派</span><span class="cc">386 部</span></a>
+        <a class="cat-item" href="#picks"><span class="cn">黑色电影</span><span class="cd">经典黑色 · 新黑色</span><span class="cc">142 部</span></a>
+        <a class="cat-item" href="#picks"><span class="cn">北欧冷调</span><span class="cd">冰岛 · 丹麦 · 挪威</span><span class="cc">96 部</span></a>
+        <a class="cat-item" href="#picks"><span class="cn">亚洲犯罪</span><span class="cd">韩国 · 日本 · 香港</span><span class="cc">178 部</span></a>
+        <a class="cat-item" href="#picks"><span class="cn">科幻惊悚</span><span class="cd">幽闭空间 · 近未来</span><span class="cc">124 部</span></a>
+        <a class="cat-item" href="#picks"><span class="cn">独立作者电影</span><span class="cd">长镜头 · 非线性</span><span class="cc">210 部</span></a>
+        <a class="cat-item" href="#deep"><span class="cn">4K 修复档案</span><span class="cd">重调色 · 补回片段</span><span class="cc">74 部</span></a>
+        <a class="cat-item" href="#deep"><span class="cn">导演专题</span><span class="cd">按作者脉络连看</span><span class="cc">23 个</span></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="section" id="deep">
+      <div class="sec-head">
+        <h2>深度解析：午夜场类型片怎么分、怎么看</h2>
+      </div>
+      <div class="deep">
+        <h3>悬疑犯罪里，本格与社会派的差别在哪</h3>
+        <p>
+          本格推理的重心在“谜面是否公平”：线索是否全部摆在观众面前、推理链是否可复现。
+          社会派的重点则是“案件为什么会发生”，动机往往牵涉制度、阶层与家庭结构。
+          两者对观看状态的要求不同——本格适合精神清醒时逐帧找线索，社会派更适合允许自己走神、让情绪慢慢积累的深夜。
+          像《雾港第七夜》属于偏本格的结构，前 40 分钟几乎把所有关键物证都露了一遍；
+          而《深水区》是典型社会派，水下打捞只是引子，真正推进的是库区搬迁的旧账。
+        </p>
+        <h3>北欧冷调为什么总显得“慢”</h3>
+        <p>
+          所谓冷调，不只是色温偏蓝，而是一套叙事节律：大量空镜、少量对白、把信息藏在环境里。
+          《北方无声》的雪原空镜并不是拖延，它在提示“这片区域没有目击者”；
+          《雪线以北》几乎不用配乐，靠引擎与风声填补沉默，反而让观众对异常声响更敏感。
+          如果你习惯快节奏剪辑，建议先从 95 分钟以内、对白密度稍高的条目入手，再进入长剧集。
+        </p>
+        <h3>修复版值不值得优先看</h3>
+        <p>判断一部修复版是否值得优先，可以看三个具体维度：</p>
+        <ul>
+          <li><b>色温是否重调：</b>夜景片的钠灯、霓虹、雾面反光最容易在旧拷贝里糊成一片。</li>
+          <li><b>是否补回删减片段：</b>补回的家庭线、码头对话常常直接影响动机成立与否。</li>
+          <li><b>音轨是否重混：</b>幽闭空间类作品对环境声依赖极高，低频被压掉会损失一半氛围。</li>
+        </ul>
+        <p>
+          以《雾港第七夜》为例，修复版同时满足前两项；《北方无声》导演剪辑版满足第二项；
+          《第七轨道》属于第三项。三类修复的观看价值排序并不一样，先看补回片段的版本，通常收益最高。
+        </p>
+        <h3>午夜场与白天观看的差别</h3>
+        <p>
+          低照度作品在明亮环境里看，暗部细节会被环境光吃掉；而连续长镜头在白天容易被外界打断。
+          午夜场的真正优势是“不被打断的连续时间”，这也是为什么《长夜放映员》这类由固定机位长镜头构成的作品，
+          更适合一次性看完，而不是分三次。反过来，短片集《零点十七分》就是为碎片时间设计的，
+          每部 12—20 分钟，随时可以停。
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. 体验指南 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <h2>观影路径：从哪一部开始投入</h2>
+        <span class="sec-desc">按顺序看，判断成本最低</span>
+      </div>
+      <div class="steps">
+        <div class="step-item">
+          <div>
+            <h3>先确认当晚可用的连续时间</h3>
+            <p>少于 100 分钟就选短片集或 95 分钟以内的条目；超过两小时再考虑《深水区》这类 132 分钟的作品。</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div>
+            <h3>用一部中等强度作品试口味</h3>
+            <p>《末班渡轮》97 分钟、结构清楚、反转可预期，是判断自己是否吃得下交叉叙事的低成本入口。</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div>
+            <h3>再决定进本格还是社会派</h3>
+            <p>喜欢逐帧找线索走本格线（《雾港第七夜》）；更在意动机与背景走社会派线（《深水区》《无声证词》）。</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div>
+            <h3>剧集放在周末，单片放在工作日</h3>
+            <p>《北方无声》6 集长度更适合周末连续看；工作日夜里用《零点十七分》的单集控制时间。</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div>
+            <h3>比较同类条目时看这三个指标</h3>
+            <p>片长是否匹配可用时间、是否依赖暗部细节、是否有补回片段。三项满足两项以上再投入。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 类型对照 -->
+    <section class="section" id="compare">
+      <div class="sec-head">
+        <h2>类型对照：本格 / 社会派 / 冷调剧集</h2>
+      </div>
+      <div class="compare">
+        <div class="compare-col">
+          <h3>本格推理</h3>
+          <dl>
+            <dt>代表条目</dt>
+            <dd>雾港第七夜、末班渡轮</dd>
+            <dt>观看状态</dt>
+            <dd>需保持清醒，适合逐段暂停找线索</dd>
+            <dt>片长区间</dt>
+            <dd>95—120 分钟</dd>
+            <dt>判断依据</dt>
+            <dd>线索是否提前公开、推理能否复现</dd>
+          </dl>
+        </div>
+        <div class="compare-col">
+          <h3>社会派犯罪</h3>
+          <dl>
+            <dt>代表条目</dt>
+            <dd>深水区、无声证词</dd>
+            <dt>观看状态</dt>
+            <dd>允许情绪积累，适合连续看完</dd>
+            <dt>片长区间</dt>
+            <dd>120 分钟以上偏多</dd>
+            <dt>判断依据</dt>
+            <dd>动机是否与背景结构扣紧</dd>
+          </dl>
+        </div>
+        <div class="compare-col">
+          <h3>北欧冷调剧集</h3>
+          <dl>
+            <dt>代表条目</dt>
+            <dd>北方无声、雪线以北</dd>
+            <dt>观看状态</dt>
+            <dd>适合周末整段，忌频繁打断</dd>
+            <dt>片长区间</dt>
+            <dd>单集 50—60 分钟</dd>
+            <dt>判断依据</dt>
+            <dd>环境信息是否承担叙事、空镜是否有功能</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="section" id="faq">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>第一次接触午夜场类型片，从哪一部开始看比较好？</summary>
+          <div class="faq-body">建议从《末班渡轮》开始：97 分钟、结构清楚、三组人物交叉但不复杂。看完能判断自己更吃本格线索还是人物动机，再决定往下走《雾港第七夜》还是《深水区》。</div>
+        </details>
+        <details>
+          <summary>悬疑犯罪和黑色电影到底有什么区别？</summary>
+          <div class="faq-body">悬疑犯罪是按“谜题与调查”划分的内容类型；黑色电影是按光影风格与道德基调划分的形态，常见于 1940—1970 年代好莱坞，也延伸出新黑色。<b>一部片可以同时是悬疑犯罪和黑色电影</b>，比如《雨夜霓虹》既有调查线，也有典型的高对比光影与灰色结局。</div>
+        </details>
+        <details>
+          <summary>北欧冷调剧集一般多久更新一集？</summary>
+          <div class="faq-body">这类剧集多为 6—8 集的限定剧，通常整季一次性放出，不存在周更。像《北方无声》就是 6 集一次上线，导演剪辑版补回家庭线后仍是完整一季，适合周末连续看完。</div>
+        </details>
+        <details>
+          <summary>4K 修复版一定要优先看吗？</summary>
+          <div class="faq-body">不一定。判断标准看修复内容：补回删减片段的价值最高（如《北方无声》），色温重调次之（如《雾港第七夜》），单纯提升分辨率但未改音轨的修复，收益相对有限。</div>
+        </details>
+        <details>
+          <summary>为什么很多午夜场条目片长都在 95 分钟以内？</summary>
+          <div class="faq-body">因为午夜场的可用时间通常从 23:00 开始，95 分钟以内能在凌晨一点前结束，不影响第二天。这也是《零点十七分》这类短片的优势——单集 12—20 分钟，随时可停。</div>
+        </details>
+        <details>
+          <summary>同一部片，修复版和导演剪辑版应该选哪个？</summary>
+          <div class="faq-body">先看你要的是什么。修复版主要改善画质与音轨，故事不变；导演剪辑版会改动叙事结构，比如补回家庭线、调整集序。如果只打算看一遍，优先导演剪辑版；如果已经熟悉故事，修复版更适合重看。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 9. 用户评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <h2>影迷评论</h2>
+        <span class="sec-desc">来自午夜场常驻观众</span>
+      </div>
+      <div class="cmt-grid">
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#5b7cfa">林</span><span class="cmt-name">林间夜航</span><span class="cmt-star">★★★★★</span></div>
+          <p>《雾港第七夜》修复版的差别真的能看出来，码头那场雾里三层人物站位以前完全糊成一片。</p>
+          <p class="cmt-tag">雾港第七夜</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#8a6cf0">陈</span><span class="cmt-name">陈默不语</span><span class="cmt-star">★★★★☆</span></div>
+          <p>《北方无声》补回家庭线之后动机说得通了，但节奏确实更慢，第一集差点睡着。</p>
+          <p class="cmt-tag">北方无声</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#4fc2a0">苏</span><span class="cmt-name">苏北有雪</span><span class="cmt-star">★★★★★</span></div>
+          <p>《雪线以北》没有配乐这点太狠了，雪粒敲玻璃的声音一直记到现在。</p>
+          <p class="cmt-tag">雪线以北</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#e2607a">周</span><span class="cmt-name">周更不追剧</span><span class="cmt-star">★★★☆☆</span></div>
+          <p>《无声证词》法庭段确实好，但前半段铺垫有点长，我分了两次才看完。</p>
+          <p class="cmt-tag">无声证词</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#f2c14e">许</span><span class="cmt-name">许夜行</span><span class="cmt-star">★★★★★</span></div>
+          <p>《长夜放映员》14 个固定机位长镜头，看完想立刻再放一遍。老影院那个放映室太有说服力了。</p>
+          <p class="cmt-tag">长夜放映员</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#5b7cfa">何</span><span class="cmt-name">何处的风</span><span class="cmt-star">★★★★☆</span></div>
+          <p>《末班渡轮》第二遍才看出前 30 分钟全是线索，结构确实扎实，就是结尾收得稍快。</p>
+          <p class="cmt-tag">末班渡轮</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#8a6cf0">吴</span><span class="cmt-name">吴十九</span><span class="cmt-star">★★★★☆</span></div>
+          <p>《第七轨道》单场景撑 89 分钟不容易，灯管闪烁那个时间暗示挺妙的。</p>
+          <p class="cmt-tag">第七轨道</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#4fc2a0">沈</span><span class="cmt-name">沈桥南</span><span class="cmt-star">★★★★★</span></div>
+          <p>《零点十七分》按车厢顺序重排了一遍，第十一部接第一部居然能闭环，设计得很巧。</p>
+          <p class="cmt-tag">零点十七分</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#e2607a">李</span><span class="cmt-name">李三更</span><span class="cmt-star">★★★☆☆</span></div>
+          <p>《深水区》水下段落太多了，我是快进看完的，可能不适合我这种耐心有限的。</p>
+          <p class="cmt-tag">深水区</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#f2c14e">郑</span><span class="cmt-name">郑观星</span><span class="cmt-star">★★★★★</span></div>
+          <p>《雨夜霓虹》换了高码率拷贝之后，湿地面反光的层次终于出来了，值得重看一遍。</p>
+          <p class="cmt-tag">雨夜霓虹</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#5b7cfa">马</span><span class="cmt-name">马灯一盏</span><span class="cmt-star">★★★★☆</span></div>
+          <p>《铁幕回声》的黑白布光太适合截图研究了，火车站那场阴影调度反复看了三遍。</p>
+          <p class="cmt-tag">铁幕回声</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#8a6cf0">唐</span><span class="cmt-name">唐不眠</span><span class="cmt-star">★★★★☆</span></div>
+          <p>「95 分钟以内」筛选救了我，工作日夜里的可用时间真的只有这么长。</p>
+          <p class="cmt-tag">筛选功能</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#4fc2a0">范</span><span class="cmt-name">范家老三</span><span class="cmt-star">★★★★★</span></div>
+          <p>《北方无声》第一集前 12 分钟的雪原空镜，我单独又放了一次，确实有信息在里头。</p>
+          <p class="cmt-tag">北方无声</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#e2607a">韩</span><span class="cmt-name">韩江雪</span><span class="cmt-star">★★★☆☆</span></div>
+          <p>《雾港第七夜》修复得不错，但我觉得原版的颗粒感更有味道，这点可能见仁见智。</p>
+          <p class="cmt-tag">雾港第七夜</p>
+        </div>
+        <div class="cmt">
+          <div class="cmt-top"><span class="avatar" style="background:#f2c14e">曹</span><span class="cmt-name">曹夜读</span><span class="cmt-star">★★★★☆</span></div>
+          <p>《夜班影院十年》纪录片里那几本排片手账太有意思了，比正片还好看。</p>
+          <p class="cmt-tag">夜班影院十年</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. 相关资讯 -->
+    <section class="section" id="info">
+      <div class="sec-head">
+        <h2>相关资讯</h2>
+        <span class="sec-desc">类型动态与条目变动</span>
+      </div>
+      <div class="news-cards">
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/zixun-xiufu11/600/400" width="600" height="400" loading="lazy" alt="雾港第七夜修复版调色工作照">
+          <div>
+            <h3>《雾港第七夜》修复团队公布调色对比</h3>
+            <p class="nc-date">2026-11-28</p>
+            <p>公开了码头夜景三组调色前后对比，钠灯的青绿色偏是主要调整对象。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/zixun-beiou12/600/400" width="600" height="400" loading="lazy" alt="北方无声导演剪辑版剧照">
+          <div>
+            <h3>《北方无声》剪辑版补回 26 分钟家庭线</h3>
+            <p class="nc-date">2026-11-27</p>
+            <p>导演访谈提到，家庭线前移是为了让第一集就有动机暗示。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/zixun-heise13/600/400" width="600" height="400" loading="lazy" alt="黑色电影胶片档案画面">
+          <div>
+            <h3>黑色电影频道新增 12 部 1940 年代条目</h3>
+            <p class="nc-date">2026-11-26</p>
+            <p>其中 4 部首次提供中文字幕，含两部长期缺失完整拷贝的 B 级作品。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/zixun-duanpian14/600/400" width="600" height="400" loading="lazy" alt="末班地铁短片集拍摄现场">
+          <div>
+            <h3>《零点十七分》短片集完成收官三部</h3>
+            <p class="nc-date">2026-11-25</p>
+            <p>三部收官短片共用同一列车厢拍摄，可按编号重排成完整时间线。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/zixun-yingu15/600/400" width="600" height="400" loading="lazy" alt="第七轨道音轨修复设备画面">
+          <div>
+            <h3>《第七轨道》原始混音恢复完成</h3>
+            <p class="nc-date">2026-11-24</p>
+            <p>走廊灯管电流声恢复为原始混音，低频段落不再被压缩处理。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/zixun-piaobang16/600/400" width="600" height="400" loading="lazy" alt="影迷投票榜单展示画面">
+          <div>
+            <h3>影迷投票「最想重看午夜场」榜单更新</h3>
+            <p class="nc-date">2026-11-23</p>
+            <p>《长夜放映员》升至第二，《铁幕回声》新进前十，投票参与数破八千。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 11. 相关推荐 -->
+    <section class="section" id="related">
+      <div class="sec-head">
+        <h2>相关推荐方向</h2>
+        <span class="sec-desc">延伸观看的具体方向词</span>
+      </div>
+      <div class="rel-tags">
+        <a href="#picks">港口夜戏犯罪片 <span>集</span></a>
+        <a href="#picks">冰岛犯罪限定剧 <span>6 部</span></a>
+        <a href="#picks">无配乐惊悚 <span>9 部</span></a>
+        <a href="#picks">法庭反转片 <span>14 部</span></a>
+        <a href="#picks">新黑色电影 <span>21 部</span></a>
+        <a href="#picks">单场景科幻 <span>11 部</span></a>
+        <a href="#picks">影院题材独立片 <span>7 部</span></a>
+        <a href="#picks">20 分钟以内短片 <span>68 部</span></a>
+      </div>
+    </section>
+
+    <!-- 12. 补充：午夜场时间线 -->
+    <section class="section" id="timeline">
+      <div class="sec-head">
+        <h2>午夜场条目时间线</h2>
+        <span class="sec-desc">从经典黑色到近年修复</span>
+      </div>
+      <div class="panel panel-pad">
+        <ul class="timeline">
+          <li>
+            <span class="tl-year">1948</span>
+            <span class="tl-t">铁幕回声</span>
+            <span class="tl-s">冷战题材黑白谍战片，火车站阴影调度成为后续黑色电影的参考样本。</span>
+          </li>
+          <li>
+            <span class="tl-year">1998</span>
+            <span class="tl-t">雾港第七夜</span>
+            <span class="tl-s">港口夜戏罪案片，2026 年完成 4K 修复并补回 3 分钟码头对话。</span>
+          </li>
+          <li>
+            <span class="tl-year">2011</span>
+            <span class="tl-t">雨夜霓虹</span>
+            <span class="tl-s">新黑色电影代表作，全程实景雨夜拍摄，2026 年更换高码率拷贝。</span>
+          </li>
+          <li>
+            <span class="tl-year">2019</span>
+            <span class="tl-t">雪线以北</span>
+            <span class="tl-s">挪威公路罪案，全片近乎无配乐，成为冷调节目的常见入口。</span>
+          </li>
+          <li>
+            <span class="tl-year">2024</span>
+            <span class="tl-t">北方无声</span>
+            <span class="tl-s">冰岛 6 集限定剧，2026 年推出补回家庭线的导演剪辑版。</span>
+          </li>
+          <li>
+            <span class="tl-year">2026</span>
+            <span class="tl-t">零点十七分</span>
+            <span class="tl-s">11 部末班地铁短片集，收官三部于 11 月上线，可重排成完整时间线。</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 13. 补充：创作者证言 -->
+    <section class="section" id="voices">
+      <div class="sec-head">
+        <h2>创作者与选片人证言</h2>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p>“午夜场不是把片子放晚一点，而是把观众的注意力当成稀缺资源来对待。95 分钟这条线不是规矩，是我们对第二天要上班的人的体谅。”</p>
+          <p class="q-by"><b>选片人 · 老麦</b> ／ 午夜场排片组</p>
+        </div>
+        <div class="quote">
+          <p>“《雾港第七夜》最难修的不是噪点，是雾里三层人物的站位。调色时我们反复确认过原底片的光位，才敢动钠灯的青绿。”</p>
+          <p class="q-by"><b>修复师 · 程一舟</b> ／ 4K 修复档案</p>
+        </div>
+        <div class="quote">
+          <p>“《零点十七分》十一部短片共用一节车厢，拍到第九部时演员已经能凭脚步声判断自己该在第几秒入画。”</p>
+          <p class="q-by"><b>导演 · 徐未</b> ／ 午夜短片集</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="rail-right" aria-label="更新流与榜单">
+    <div class="panel" style="margin-bottom:var(--sp-3)">
+      <div class="panel-title">今日更新 <span class="pt-sub">6 条</span></div>
+      <ul class="mini-list panel-pad" style="padding-top:6px;padding-bottom:8px">
+        <li><span class="mt">雾港第七夜 4K 修复版</span><span class="ms">11-29 已上线</span></li>
+        <li><span class="mt">北方无声 导演剪辑版</span><span class="ms">11-29 第 1—3 集</span></li>
+        <li><span class="mt">冷面与冷光 专题</span><span class="ms">11-28 新增 2 部</span></li>
+        <li><span class="mt">零点十七分 第 9—11 部</span><span class="ms">11-28 已上线</span></li>
+        <li><span class="mt">雨夜霓虹 高码率拷贝</span><span class="ms">11-27 已替换</span></li>
+        <li><span class="mt">95 分钟以内筛选</span><span class="ms">11-27 新增</span></li>
+      </ul>
+    </div>
+
+    <div class="panel" style="margin-bottom:var(--sp-3)">
+      <div class="panel-title">午夜场热度榜 <span class="pt-sub">本周</span></div>
+      <ul class="rank-list panel-pad" style="padding-top:6px;padding-bottom:8px">
+        <li><span class="rank-no">1</span><div><span class="rt">雾港第七夜</span><span class="rs">8.7 · 修复版</span></div></li>
+        <li><span class="rank-no">2</span><div><span class="rt">长夜放映员</span><span class="rs">8.8 · 口碑条目</span></div></li>
+        <li><span class="rank-no">3</span><div><span class="rt">北方无声</span><span class="rs">9.1 · 剪辑版</span></div></li>
+        <li><span class="rank-no">4</span><div><span class="rt">雪线以北</span><span class="rs">8.4 · 冷调</span></div></li>
+        <li><span class="rank-no">5</span><div><span class="rt">雨夜霓虹</span><span class="rs">8.5 · 新黑色</span></div></li>
+        <li><span class="rank-no">6</span><div><span class="rt">无声证词</span><span class="rs">8.2 · 法庭</span></div></li>
+        <li><span class="rank-no">7</span><div><span class="rt">末班渡轮</span><span class="rs">7.8 · 交叉叙事</span></div></li>
+        <li><span class="rank-no">8</span><div><span class="rt">第七轨道</span><span class="rs">8.0 · 单场景</span></div></li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">观看提示</div>
+      <p class="rail-note" style="margin:0;padding:0 var(--sp-3) var(--sp-3);border-top:0">
+        23:00 后优先选 95 分钟以内条目；幽闭空间类建议戴耳机；修复版与导演剪辑版请留意条目括注。
+      </p>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name">午夜星辰电影网</span>
+        <p>为深夜观影准备的类型片档案站，按午夜场排片逻辑整理悬疑犯罪、黑色电影、北欧冷调与独立作者电影。</p>
+      </div>
+      <div class="foot-col">
+        <h4>片单频道</h4>
+        <ul>
+          <li><a href="#picks">午夜场精选片单</a></li>
+          <li><a href="#latest">最新更新</a></li>
+          <li><a href="#cats">分类入口</a></li>
+          <li><a href="#timeline">条目时间线</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>阅读与判断</h4>
+        <ul>
+          <li><a href="#overview">午夜场类型片概览</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">观影路径</a></li>
+          <li><a href="#compare">类型对照</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区与问答</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">影迷评论</a></li>
+          <li><a href="#info">相关资讯</a></li>
+          <li><a href="#voices">创作者证言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="fb-l">
+        <span>© 2026 午夜星辰电影网</span>
+        <span>条目信息为示例性整理，片长与版本以条目页标注为准</span>
+      </div>
+      <div class="fb-l">
+        <span>午夜场 · 类型片 · 冷门佳片档案</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var btn = document.getElementById('qBtn');
+  var note = document.getElementById('searchNote');
+  var pickNote = document.getElementById('pickNote');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .movie-card'));
+  var allSections = Array.prototype.slice.call(document.querySelectorAll('main .section'));
+
+  function runSearch(){
+    var kw = (q.value || '').trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){ c.style.display = ''; });
+      note.classList.remove('on'); note.textContent = '';
+      pickNote.classList.remove('on'); pickNote.textContent = '';
+      allSections.forEach(function(s){ s.style.display = ''; });
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var key = (c.getAttribute('data-key') || '') + ' ' + c.textContent.toLowerCase();
+      var ok = key.toLowerCase().indexOf(kw) > -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    allSections.forEach(function(s){ s.style.display = ''; });
+
+    if(hit === 0){
+      note.classList.add('on');
+      note.textContent = '没有找到与“' + q.value.trim() + '”匹配的片单条目，可试试「悬疑」「北欧」「修复」「短片」等类型词。';
+      pickNote.classList.add('on');
+      pickNote.textContent = '当前片单中没有匹配项。';
+    } else {
+      note.classList.add('on');
+      note.textContent = '片单中匹配到 ' + hit + ' 个条目。';
+      pickNote.classList.add('on');
+      pickNote.textContent = '已筛选出 ' + hit + ' 个与“' + q.value.trim() + '”相关的条目。';
+    }
+  }
+
+  btn.addEventListener('click', runSearch);
+  q.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+  q.addEventListener('input', function(){ if(!q.value.trim()) runSearch(); });
+
+  var rnd = document.getElementById('randomPick');
+  rnd.addEventListener('click', function(){
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; });
+    if(!visible.length) visible = cards;
+    var pick = visible[Math.floor(Math.random() * visible.length)];
+    pick.scrollIntoView({behavior:'smooth', block:'center'});
+    pick.style.borderColor = 'rgba(242,193,78,.85)';
+    setTimeout(function(){ pick.style.borderColor = ''; }, 1800);
+  });
+
+  // 锚点滚动偏移（公告条 + 页头）
+  function offset(){
+    var a = document.getElementById('announce');
+    var h = document.querySelector('.site-head');
+    return (a ? a.offsetHeight : 0) + (h ? h.offsetHeight : 0) + 16;
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      var id = link.getAttribute('href').slice(1);
+      if(!id) return;
+      var target = document.getElementById(id);
+      if(!target) return;
+      e.preventDefault();
+      var top = target.getBoundingClientRect().top + window.pageYOffset - offset();
+      window.scrollTo({top: Math.max(top, 0), behavior:'smooth'});
+      history.replaceState(null, '', '#' + id);
+    });
+  });
+})();
+</script>
+</body>
+              </html>
